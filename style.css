@@ -1,0 +1,59 @@
+body{
+    text-align: center;
+    background-color: #eeeeee;
+}
+label{
+    display:block;
+}
+h1{
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing:6px;
+    font-size:40px;
+    color: #000000;
+    margin-top: 15px;
+    margin-bottom:15px;
+}
+input[type="range"]{
+    width: 100%;    
+}
+textarea{
+    width: 100%;
+    resize:none;
+    min-width:300px;
+    font-size: 13px;
+}
+.card{
+    height: 100%;
+}
+.card-header{
+    font-weight: bold;
+    color:#ffffff;
+}
+.row>.div{
+    margin-bottom:15px;
+}
+.card-body{
+    flex:0;
+}
+input[type]{
+    width: 55px;        
+    height: 55px;    
+    background-color: transparent; 
+    border: 1px solid #ccc; 
+}
+@media (max-width: 575.98px) {
+    #resultHex, #resultRgba {
+        rows: 1;
+        font-size: 0.8rem;
+    }
+    .card-body {
+        padding:0;
+    }
+}
+#textInput{
+    width:100%;
+}
+body.dark { 
+    background-color: #333; color: white; 
+}
